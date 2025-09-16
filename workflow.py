@@ -186,7 +186,7 @@ def rephrase_quote_hybrid(quote: str) -> str:
 
 @task
 def save_to_google_sheet(quote: str):
-    creds_path = r"C:\Users\pc\Desktop\fun projects\Motivational_quote_gen\google-creds.json"
+    creds_path = r"C:\Users\pc\Destop\fun projects\Motivational_quote_gen\google-creds.json"
     
     if not os.path.exists(creds_path):
         raise FileNotFoundError(f"Credentials file not found at: {creds_path}")
